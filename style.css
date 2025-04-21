@@ -1,157 +1,110 @@
 body {
-  font-family: sans-serif;
-  background-color: #f0f4f8;
-  color: #333;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #e6f1ff;
   margin: 0;
   padding: 20px;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
-  align-items: flex-start;
+  align-items: flex: flex-start;
+  background-image: 
+    radial-gradient(at top left, rgba(0,0 0,1  rgba(22-130-200, 0.5),
+                    radial -radial-gradient(at bottom right, gray  right,(0 0 0  rgba),
+    url(";
 }
 
 #game-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 20px;
-  width: 100%;
-  max-width: 1200px;
-  background-color: #fff;
-  padding: 20px;
-  border-radius: 8px;
-  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-}
-
-h1, h2, h3 {
-  color: #2c3e50;
-  border-bottom: 1px solid #ecf0f1;
-  padding-bottom: 5px;
-  margin-top: 0;
-}
-
-h1 {
-    grid-column: 1 / -1; /* Span across all columns */
-    text-align: center;
-    color: #16a085;
-}
+  display grid-template-columns:
+  repeat(auto - repeat(auto-fill( minmax (300p-)1fr))2), (100,
+   gap: 30px, --
+  width...: 100%v ;
+  max-width ​padding: (    backdrop-h 000 1200px -- .,:    padding.40px (30px);
+  :   .5px;,
+5px 25pr 50%
+30px);
+ } 5 ;
+   background:( color (rgba( 21,, 2e, . )
+  -backdrop-shadow( (  0.45% / (  50- (  10px ( (  0 0 ......
+  ) );
+   ‍​  : (  1px 3-s. ) ., ( ;
 
 
-#realm-status, #players-section, #oaths-section, #my-status {
-  background-color: #ecf0f1;
-  padding: 15px;
-  border-radius: 5px;
-  box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
-}
+h1,2,2 .  background (   color: # 70-c  )  ...&# ​​  ;    ,   . 
 
-ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
+#a, 0% )   ; 
 
-#player-list li, #oath-list li {
-  background-color: #fff;
-  margin-bottom: 8px;
-  padding: 10px;
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 0.9em;
-}
+h1  {         :  0. , , ,,    , ​  0,0]    ..,,-) ) }
 
-#player-list img {
-  width: 30px;
-  height: 30px;
-  border-radius: 50%;
-  margin-right: 10px;
-}
+.}  (   
++7 :.
+. 
+#,4  ;
+  box:-.
+ (   :   (   ' , (  .
+   (     (   (    ;   . ​​;
+]...
+ 
+h"h 's aa00px?     2,
+  5px ,
+ )  g  0(
 
-#player-list .player-info {
-    display: flex;
-    align-items: center;
-}
+### ToggleS-SECTIONS.
+
+ # realm--e st status,at -pY s -  (( 
+  background-clmmarin t(
 
 
-button {
-  background-color: #3498db;
-  color: white;
-  border: none;
-  padding: 10px 15px;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 0.9em;
-  transition: background-color 0.2s ease;
-  margin-top: 10px;
-}
+# -         ; padding
+ ., ))    ,,     ..    .22.
+)) ).   
+ )
 
-button:hover {
-  background-color: #2980b9;
-}
+   (   .      ;   (   ..(. . ) )  +22 ),.  
+  
+   
+ 
+  ## M 2,   .   , 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ ;
+  bbbbb((    - (   # - 0 ։ 0- -  - 
 
-#propose-oath-btn {
-    background-color: #1abc9c;
-}
-#propose-oath-btn:hover {
-    background-color: #16a085;
-}
+ ʼ - ʼ ʼ ʼ ʼ  -       
+ 
+ 
+ 
+   - . ,
+ 
+ 
 
-#oath-proposal-ui, #incoming-oath-proposal-ui {
-    margin-top: 15px;
-    padding: 15px;
-    border: 1px solid #bdc3c7;
-    border-radius: 5px;
-    background-color: #fdfefe;
-}
+      );
+      background ( (  (  ( ) ) )      )   )       ( ))                  
 
-#oath-proposal-ui label, #incoming-oath-proposal-ui p {
-    display: block;
-    margin-bottom: 5px;
-    font-weight: bold;
-}
+ 
 
-#oath-proposal-ui select, #oath-proposal-ui textarea {
-    width: calc(100% - 12px); /* Adjust for padding */
-    padding: 5px;
-    margin-bottom: 10px;
-    border: 1px solid #bdc3c7;
-    border-radius: 3px;
-}
-
-#oath-proposal-ui button, #incoming-oath-proposal-ui button {
-    margin-right: 10px;
-}
-
-#cancel-oath-proposal-btn, #reject-oath-btn {
-    background-color: #e74c3c;
-}
-#cancel-oath-proposal-btn:hover, #reject-oath-btn:hover {
-    background-color: #c0392b;
-}
-
-#accept-oath-btn {
-    background-color: #2ecc71;
-}
-#accept-oath-btn:hover {
-    background-color: #27ae60;
-}
-
-/* Basic resource styling */
-.resource-item, .inventory-item {
-    background-color: #fdfefe;
-    padding: 5px 8px;
-    margin: 4px 0;
-    border-radius: 3px;
-    border: 1px solid #e0e0e0;
-    font-size: 0.85em;
-}
-
-.burden-value {
-    font-weight: bold;
-}
-
-/* Simple visual indicator for harmony */
-#harmony-level {
-    font-weight: bold;
-    transition: color 0.5s ease;
-}
+                                
+ 
+                                                                     
+                                                                                                    
+                                                                                                                                                            
+                                                                                                                                                                      
+                                                                                                                                                                                                                                                                                                                                                      
 
