@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Echo Bloom</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/websim@latest/dist/websim.js"></script>
+</head>
+<body>
+  <div id="game-container">
+    <h1>Echo Bloom</h1>
+    <div id="realm-status">
+      <h2>Realm State</h2>
+      <p>Overall Harmony: <span id="harmony-level">Calculating...</span></p>
+      <div id="resource-pool">
+        <h3>Available Resources</h3>
+        <!-- Resources will be dynamically added here -->
+      </div>
+    </div>
+
+    <div id="players-section">
+      <h2>Players</h2>
+      <ul id="player-list">
+        <!-- Player info will be dynamically added here -->
+      </ul>
+    </div>
+
+    <div id="oaths-section">
+      <h2>Active Oaths</h2>
+      <ul id="oath-list">
+        <!-- Oaths will be dynamically added here -->
+      </ul>
+      <button id="propose-oath-btn">Propose New Oath</button>
+      <!-- Oath proposal UI (initially hidden) -->
+      <div id="oath-proposal-ui" style="display: none;">
+        <h3>Propose Oath</h3>
+        <label for="oath-partner">Select Partner:</label>
+        <select id="oath-partner"></select>
+        <br>
+        <label for="oath-terms">Terms:</label>
+        <textarea id="oath-terms" placeholder="Describe the agreement..."></textarea>
+        <br>
+        <button id="send-oath-proposal-btn">Send Proposal</button>
+        <button id="cancel-oath-proposal-btn">Cancel</button>
+      </div>
+       <!-- Incoming Oath proposal UI (initially hidden) -->
+       <div id="incoming-oath-proposal-ui" style="display: none;">
+         <h3>Incoming Oath Proposal</h3>
+         <p>From: <span id="oath-proposer-name"></span></p>
+         <p>Terms: <span id="incoming-oath-terms"></span></p>
+         <button id="accept-oath-btn">Accept</button>
+         <button id="reject-oath-btn">Reject</button>
+       </div>
+    </div>
+
+     <div id="my-status">
+      <h2>My Status</h2>
+      <p>Burden: <span id="my-burden">0</span></p>
+      <div id="my-inventory">
+        <h3>My Inventory</h3>
+        <!-- Inventory items will be dynamically added here -->
+      </div>
+       <button id="convert-resource-btn">Convert Resource</button>
+       <!-- Add conversion UI later -->
+    </div>
+
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "uuid": "https://cdn.jsdelivr.net/npm/uuid@9.0.1/dist/esm-browser/index.js"
+      }
+    }
+  </script>
+  <script type="module" src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
